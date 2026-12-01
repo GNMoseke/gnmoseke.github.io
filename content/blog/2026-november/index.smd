@@ -1,0 +1,103 @@
+---
+.title = "September/October/November 2026, In Bullet Points",
+.date = @date("2026-12-01T08:33:32+0000"),
+.author = "Garrett Moseke",
+.layout = "post.shtml",
+.description = "Why write on blog when not write on blog do trick",
+.tags = ["Personal","Reflection"],
+.aliases = [],
+---
+
+>[]($block.attrs("author-note"))
+> Been a while huh? Turns out when you have to handle such things as:
+>
+>  Moving across the city
+>
+>  Fully furnishing your new apartment because your old one had nothing
+>
+>  Work being insane
+>
+>  Starting a new relationship ([relevant xkcd](https://xkcd.com/684/))
+>
+>  Changing the font you use on your terminal (truly earth shaking)
+>
+> You end up getting distracted and forgetting to do your monthly recaps. So prepare for
+> one mightily short mega-recap.
+
+# Stuff I Did
+## Ran
+* I have really not been running enough this year at all:
+    * September: 41.7km
+    * October: 15.4km (pitiful! but this was the month I was moving)
+    * November: 49.2km
+* This is shaping up to be my lowest distance year in a while, and the first since I
+  started seriously running where I won't hit the 1000km mark.
+* I can forgive myself for some of this, because it has been such a hectic couple months,
+  but I do need to take better care of my body.
+* To that end, a buddy and I signed up for an ultramarathon in Scotland in April! Because
+  why not overcorrect to maximum intensity?
+
+## Played
+* Similarly, I have not been playing many games due to the aforementioned constant barrage
+  of things to do. I've found a little bit of time though:
+* I played a bit of *Cult of the Lamb*, but quickly bounced off of it as I don't find the
+  city building loop particularly rewarding
+* I've been playing *It Takes Two* with my girlfriend, and it's an awesome experience to
+  play with someone. It'll take us a bit to get through it, but it's one I look forward
+  to.
+* I've also recently started playing *Animal Well* and am already enchanted by it. It just
+  drops you in and says "explore," and that's been a welcome comfort in the cold miserable
+  throes of Dutch winter.
+
+## Read
+### Books
+* I have powered through at least a few books in the last few months though!
+* First was *[Farenheit 451](https://hardcover.app/books/fahrenheit-451)*, a classic I'd
+  had on my list for a long time but never gotten to. It definitely shows it's age, but as
+  many more competent literary critics than I have laid out better, it is somewhat
+  timeless as well.
+* I read *[Enshittification](https://hardcover.app/books/enshittification)* on the train
+  to and from work over the course of a couple weeks and enjoyed it, depressing though it
+  is. It can get a bit repetitive at times, but I think the content is well worth
+  internalizing, especially in the software world.
+* I finished Philip Pullman's new Book of Dust trilogy with *[The Rose Field](https://hardcover.app/books/the-rose-field)*, which was... bad.
+  I only finished it a month and a half or so ago and I can scarcely remember most of the
+  plot points, largely because nothing happens for most of the book. I just don't think
+  the trilogy as a whole was necessary at all, unfortunately. *La Belle Sauvage* was at
+  least a fun prequel, but it should have stopped there.
+* I am at the tail end of *Harry Potter en de HalfBloed Prins*, which means that my
+  readthrough of the Dutch translations is nearing the finish line! Much as I do love
+  Harry Potter (especially at this time of year), I think this will be the last time I
+  read them for a while. But it's a good way to leave them, and my Dutch has improved
+  leaps and bounds.
+
+### Not Books
+* I read, as usual, a ton of stuff from across the internet (though I've been very careful
+  to curate both my RSS feeds and the set of stuff I read on lobste.rs to be as minimally
+  depressing as possible). Some highlights:
+* [This awesome overview of Succinct data structures](https://blog.startifact.com/posts/succinct/), a thing I had never heard of before but that seem immensely useful.
+* [“LLMs are the new compilers,” said the joker to the thief](https://www.scottsmitelli.com/articles/llms-are-like-compilers/), because even though I knew going in it would bring up a lot of my own sadness about LLMs,
+  I also knew that Scott Smitelli does not miss. And he did not miss, as per usual.
+* A bunch of stuff on [my friend Mark's blog](https://crazymilk.net/)!
+
+## Listened
+* Again, no `eurydice` output this go around, both because it still needs some work and
+  because I've largely been listening to stuff either on my phone or via [Kodi](https://kodi.tv), so here's
+  some assorted recommendations:
+* [Dopamine Chamber by Fontaines D.C.](https://fontainesdc.bandcamp.com/album/dopamine-chamber) is a great addition to their catalogue
+* [The Lash by The Dirty Nil](https://thedirtynil.bandcamp.com/album/the-lash) is short
+  but bangs all the way through, particular fan of *Do You Want Me?*
+* Even though I only took a few salsa dancing lessons, [Joseito](https://lamaxima79.bandcamp.com/album/joseito) is now regularly in my rotation.
+
+# Stuff I'm Gonna Do in December
+Who knows man? My life went from "not super busy" to "overwhelming amount of stuff" very
+quickly, and even though things are now finally starting to settle down and I can get back
+a bit to a routine, my main goal is to just get through the end of the year and catch my
+breath. A lot of that new stuff is really good stuff, but it is stuff nonetheless. I think
+for December I'm going to really try and focus on *one* thing, which is getting myself
+back into distance running shape. That means things beyond just training too, it's also
+fixing my diet, getting consistent with my sleep and work boundaries, and the mental
+side of dragging my ass out of bed to run in the darkest month of the year (which is good
+mental training for the aforementioned ultra). I'd also like to get back to writing more.
+Until January then!
+
