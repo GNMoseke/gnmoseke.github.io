@@ -1,0 +1,122 @@
+---
+.title = "Do You Guys Even Like Building Software???",
+.date = @date("2026-12-09T12:55:19+0000"),
+.author = "Garrett Moseke",
+.layout = "post.shtml",
+.draft = false,
+.description = "Because the Internet needs yet another angry rant about AI Bullshit",
+.tags = ["LLM", "AI", "Software Engineering", "Opinion", "Tech"],
+.aliases = [],
+---
+
+>[]($block.attrs("author-note"))
+> Buckle up fuckers, this one is gonna be a ride.
+
+# The Part Where I Talk About AI (In Software Development) (Again)
+I've written about this a few times in a few different contexts now, but sadly this
+accursed rock on which we all live seems to continue to lose its collective mind over a
+slot machine that tells it nice things.
+
+This conversation from a work chat that I was added to against my will really sums things
+up for me from a software perspective (light formatting fixes made for readability):
+
+> My current workflow relies heavily on bouncing back and forth between
+> Claude CLI <-> Codex CLI.
+> Perhaps other's tasks wouldn't benefit as much in doing so.
+>
+> That said I am curious how to best automate more of my workflow, It seems you guys are
+> on the cutting edge of this. (and I think if I was working remotely I’d be even more
+> concerned in improving this for myself) So far I've had success in a manual process of:
+> * Step 1: Use Codex: GPT-6.2-Sol xhigh or GPT-6.2-Astra high. Define a .md spec
+> * Step 2: Ask Claude Opus 5.5 xhigh (Max for complicated tasks) to review that .md spec
+> * Step 3: Back and forth Claude <-> Codex Until both are agreeing on spec and satisfied
+>   in defining any known gaps
+> * Step 4: Claude does first past [sic] implementation as staged changes. Codex (switched to
+>   GPT-6.2-Sol high to cut down on tokens as the context length has grown). Reviews those
+>   changes
+> * Step 5: Back and forth until both those sessions are satisfied
+> * Step 6: Create new sessions review pass: Claude Opus 5.5 starts first, Codex
+>   GPT-6.2-Sol xhigh, Back and forth until they agree on needed changes
+> * Step 7: The starting sessions implement those changes (or disagree and respond)
+
+This is ***fucking insane*** right? I am not the only one thinking this, right? RIGHT?
+PLEASE?
+
+Do you know what my current workflow is????
+* Step 1: Open editor
+* Step 2: Think about code to write
+* Step 3: Write code
+* Step 4: Return to step 2
+
+Is this how people are doing it now??? The coworker that wrote this message is a big AI
+booster, so maybe it's just the full Kool-Aid drinkers that are doing shit like this? I
+hope? Please?
+
+Seriously, at what point do you look at this shit in a mirror and think to yourself: "does
+this weird chanting around the magic cauldron actually provide anything of value, or is it
+just an absurd masturbatory activity to engage in because the Very Rich People have told me
+that this new magic slot machine will definitely for really real solve everything."
+
+Just write some fucking code, man. Jesus fucking Christ. How much are you paying for
+tokens? What happens when the model providers decide to squeeze the shit out of you (not
+if, *when*, Anthropic literally [wrote the book on it](https://alignment.anthropic.com/2025/automated-researchers-sandbag)).
+
+I do not deny that models can write code now. They definitely can. My personal smell test
+remains "I don't give a shit if you used an LLM to write this as long as I can't tell you
+used an LLM to write this" (in that that indicates to me that the engineer driving was
+*paying attention*). But what fucking unholy process is this where you just throw multiple
+sycophantic slot machines at one another to get some slop shit out the other end that you
+could have just done yourself, much better, and without infuriating comments that say
+nothing or random wrapper functions that are only used once? Do you even *like* writing
+software?
+
+I have reached a point where I'm not sure I want to keep working in this industry. All
+around me it feels like people that a handful of months ago I held deep respect for are
+showing me that they don't actually care about the craft. Sure, there are still a couple I
+hold in high regard who do use LLMs (correctly), but the vast majority just seem to want
+to take whatever the Very Rich People say at face value because the robot tells them they
+look pretty.
+
+I get put on code reviews every day now with gigantic essay comments from various other
+"engineers" (read: their individual Claudes) fucking jacking each other off back and forth
+and then suggesting some random asinine bullshit change that has no real value. "I love
+that we have this test now! It really helps ensure reliability in our service contracts!
+It may be even better if we add one to cover the case where the input file is deleted
+halfway through the parse!"
+
+WHAT THE FUCK ARE YOU TALKING ABOUT???? HELLO????? WHY DO WE EVEN HAVE A TEST TO CHECK
+FILE PARSING IN THE FIRST PLACE??? THE FUCKING STANDARD LIBRARY HAS A JSON PARSER BULIT IN
+THAT WE USE!!!! WHY DO WE HAVE A 50 LINE TEST FOR THIS??? WHY WOULD THE INPUT FILE BE
+RANDOMLY DELETED???? I AM LOSING MY MIND AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+
+My final bit of vitriol on this topic is around the discussions I have when I tell people
+I don't use any LLM assistance in any facet of my life (at least intentionally, stuff is
+baked in in so many places now that it's impossible to avoid. I mean that I actively do
+not engage with chatbots or agents or anything like that). At this point I just avoid that
+conversation, but when pushed on it my go-to response is usually "If you get utility out
+of them, that's awesome. I do not and will continue to not use them out of largely moral
+and societal concerns." And the amount of ***motherfuckers*** who then try to convince me
+that they are Really Good, Actually! or that Yes They Are Trained On All Of Human Culture And
+Are Homogenizing The Unique Human Experience Of Art But There Are Lots Of Bad Things In
+The World And Look Claude Made Me A Game! makes me want to fucking scream. It feels like
+this conversation:
+* **Me:** I do not kick puppies out of moral and societal concerns from the effect of
+  normalizing kicking puppies.
+* **Other Person:** Yeah but colonialism was also bad and you are benefitting from that. I
+  don't love the idea of kicking puppies, but everyone else is kicking puppies. Plus
+  I get some utility out of kicking puppies!
+* **Me:** I recognize that I have benefitted from colonialism, but that doesn't mean I
+  throw out all my morals wholesale. I cannot stop you from kicking puppies. I do not want
+  to kick puppies, and won't kick puppies.
+* **Other Person:** Yeah I get it, but kicking puppies really reached an inflection point
+  a few months ago. It used to be pretty bad, but now you can really get a lot out of
+  kicking puppies. You should give it another go!
+
+[We Must Create The Shit Machine Indeed](https://www.mcsweeneys.net/articles/we-must-create-the-shit-machine).
+
+I am now at the point where I just send this to people when they put me on reviews for
+thousand line Claudeslop diffs:
+
+```=html
+<iframe width="720" height="475" src="https://www.youtube.com/embed/J-LE4QldsDY?si=FD3buoJLF0dUpw5k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
